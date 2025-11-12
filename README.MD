@@ -19,3 +19,10 @@ git add nome-do-arquivo
 ```Bash
 git commit -m 'primeiro commit'
 ```
+
+#### 4. Configurar credenciais do Git
+
+```Bash
+git config user.name 'nome-do-usuario'
+git config user.email 'email-do-usuario'
+```
